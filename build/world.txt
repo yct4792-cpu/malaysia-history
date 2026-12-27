@@ -1,0 +1,81 @@
+-3200|2|两河流域苏美尔出现楔形文字|苏美尔|Cuneiform writing appears in Sumer
+-2900|0|良渚古城繁荣（约数）|良渚古城遗址|The Liangzhu city flourishes in China
+-2600|2|印度河文明进入城市时期|印度河流域文明|The Indus cities arise
+-2334|2|萨尔贡建立阿卡德帝国|阿卡德帝国|Sargon founds the Akkadian Empire
+-2070|0|夏朝建立（约数）|夏朝|Xia dynasty (approx.)
+-1754|2|汉谟拉比法典|汉谟拉比法典|Code of Hammurabi
+-1600|0|商朝建立（约数）|商朝|Shang dynasty founded
+-1450|3|希腊迈锡尼文明兴盛|迈锡尼文明|Mycenaean Greece flourishes
+-1300|0|盘庚迁殷，甲骨文|甲骨文|The Shang move to Yin; oracle bones
+-1200|2|东地中海青铜时代崩溃|青铜时代晚期崩溃|Late Bronze Age collapse
+-1046|0|周武王灭商|牧野之战|Zhou overthrows Shang
+-970|2|以色列联合王国时期（传统说法）|以色列联合王国|United Israelite monarchy (traditional)
+-776|3|第一届古代奥运会（传统）|古代奥林匹克运动会|First Olympic Games (traditional)
+-770|0|周平王东迁，春秋开始|春秋时期|Spring and Autumn period begins
+-612|2|尼尼微陷落，亚述灭亡|亚述|Fall of Nineveh
+-563|2|佛陀诞生（年代有争议）|释迦牟尼|Birth of the Buddha (date debated)
+-551|0|孔子出生|孔子|Birth of Confucius
+-550|2|居鲁士建立波斯帝国|阿契美尼德王朝|Cyrus founds the Persian Empire
+-500|1|越南东山文化兴盛|东山文化|The Dong Son culture flourishes
+-490|3|马拉松战役|马拉松战役|Battle of Marathon
+-221|0|秦统一六国|秦朝|Qin unifies China
+-206|0|汉朝建立|汉朝|Han dynasty founded
+-138|0|张骞出使西域|张骞|Zhang Qian goes west
+-44|3|凯撒遇刺|尤利乌斯·凯撒|Julius Caesar assassinated
+-27|3|奥古斯都称号，罗马帝国开始|罗马帝国|Augustus and the Roman Empire
+105|0|蔡伦改进造纸术|蔡伦|Cai Lun improves paper
+192|1|林邑（占婆）建国|占婆|Champa (Linyi) founded
+220|0|东汉灭亡，三国时代|三国|End of the Han
+330|3|君士坦丁堡建成|君士坦丁堡|Constantinople dedicated
+476|3|西罗马帝国灭亡|西罗马帝国|Fall of the Western Empire
+618|0|唐朝建立|唐朝|Tang dynasty founded
+622|2|伊斯兰教历元年（希吉拉）|希吉拉|The Hijra
+751|2|怛罗斯之战|怛罗斯战役|Battle of Talas
+762|2|巴格达建城|巴格达|Baghdad founded
+800|3|查理曼加冕|查理曼|Charlemagne crowned
+802|1|吴哥王朝建立|高棉帝国|The Khmer Empire of Angkor
+960|0|北宋建立|北宋|Song dynasty founded
+1044|1|缅甸蒲甘王朝兴起|蒲甘王朝|The Pagan kingdom rises
+1066|3|诺曼征服英格兰|诺曼征服英格兰|Norman Conquest of England
+1096|3|第一次十字军东征开始|第一次十字军东征|First Crusade
+1206|0|成吉思汗建国|成吉思汗|Genghis Khan proclaimed
+1215|3|英国《大宪章》|大宪章|Magna Carta
+1238|1|泰国素可泰王国|素可泰王国|Sukhothai kingdom
+1271|0|元朝建立|元朝|Yuan dynasty
+1293|1|满者伯夷建立|满者伯夷|Majapahit founded
+1351|1|暹罗阿瑜陀耶王国建立|大城王国|Ayutthaya founded
+1368|0|明朝建立|明朝|Ming dynasty
+1405|0|郑和下西洋开始|郑和下西洋|Zheng He's voyages begin
+1453|3|君士坦丁堡陷落|君士坦丁堡的陷落|Fall of Constantinople
+1492|5|哥伦布到达美洲|哥伦布|Columbus reaches the Americas
+1498|2|达伽马到达印度|瓦斯科·达伽马|Vasco da Gama reaches India
+1521|1|麦哲伦船队抵菲律宾|斐迪南·麦哲伦|Magellan reaches the Philippines
+1526|2|莫卧儿帝国建立|莫卧儿帝国|Mughal Empire founded
+1619|1|荷兰建巴达维亚|巴达维亚|The Dutch found Batavia
+1644|0|清军入关|清朝|Qing take Beijing
+1767|1|缅甸攻破阿瑜陀耶|大城王国|Ayutthaya falls to Burma
+1776|5|美国独立宣言|美国独立宣言|US Declaration of Independence
+1789|3|法国大革命|法国大革命|French Revolution
+1840|0|鸦片战争|第一次鸦片战争|First Opium War
+1858|2|印度改由英国直接统治|英属印度|British Crown rule in India
+1868|2|明治维新|明治维新|Meiji Restoration
+1898|1|菲律宾宣告独立|菲律宾独立宣言|The Philippines declares independence
+1911|0|辛亥革命|辛亥革命|1911 Revolution in China
+1914|6|第一次世界大战爆发|第一次世界大战|First World War
+1939|6|第二次世界大战爆发|第二次世界大战|Second World War
+1945|1|印尼宣布独立|印度尼西亚独立宣言|Indonesia proclaims independence
+1947|2|印度、巴基斯坦独立|印巴分治|India and Pakistan independent
+1949|0|中华人民共和国成立|中华人民共和国|People's Republic of China
+1954|1|奠边府战役|奠边府战役|Battle of Dien Bien Phu
+1955|1|万隆亚非会议|万隆会议|Bandung Conference
+1969|6|人类登月|阿波罗11号|Moon landing
+1975|1|越战结束|越南战争|The Vietnam War ends
+1978|0|中国改革开放|改革开放|China's reform and opening
+1984|1|文莱独立|文莱|Brunei becomes independent
+1991|6|苏联解体|苏联解体|Soviet Union dissolves
+1998|1|印尼苏哈托下台|苏哈托|Suharto resigns
+2001|0|中国加入世贸组织|中国加入世界贸易组织|China joins the WTO
+2004|1|印度洋大海啸|2004年印度洋大地震|The Indian Ocean tsunami
+2008|0|北京奥运会|2008年夏季奥林匹克运动会|Beijing Olympics
+2020|6|新冠疫情全球大流行|2019冠状病毒病疫情|COVID-19 pandemic
+2022|6|俄乌全面战争爆发|俄罗斯入侵乌克兰|Russia invades Ukraine

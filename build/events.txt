@@ -1,0 +1,227 @@
+-38000||lenggong|3|Niah|尼亚洞的早期现代人|Early modern humans at Niah|砂拉越尼亚洞发现约四万年前的“深头骨”，是东南亚最早的现代人证据之一。|The "Deep Skull" from Niah Cave, about 40,000 years old, is among the earliest evidence of modern people in Southeast Asia.
+-9000||lenggong|3|Lenggong|霹雳人下葬|Burial of Perak Man|玲珑谷瓜拉努隆洞发现约一万年前的完整人类骨架。|A nearly complete skeleton about 10,000 years old was found in the Gunung Runtuh cave at Lenggong.
+-2500||neo|5||农耕与制陶传入|Farming and pottery arrive|稻作、陶器与磨制石器逐渐普及，定居聚落增加。|Rice growing, pottery and polished stone tools spread and settled villages grew.
+-300||neo|6||东山铜鼓与金属器|Dong Son drums and metalwork|越南东山风格铜鼓在雪兰莪、登嘉楼等地出土，反映早期跨海交流。|Bronze drums in the Dong Son style, found in Selangor and Terengganu, show early sea links.
+100||langkasuka|0||狼牙修兴起|Rise of Langkasuka|相传约2世纪建国，是半岛最早见于记载的政权之一。|Traditionally founded around the 2nd century, one of the earliest recorded states of the peninsula.
+515||langkasuka|6||狼牙修遣使南梁|Langkasuka sends envoys to Liang China|《梁书》记载狼牙修国王遣使者向梁朝进贡。|The Book of Liang records tribute envoys from Langkasuka's king.
+607||chitu|6||常骏出使赤土|Chang Jun's mission to Chi Tu|隋炀帝派常骏、王君政出使赤土国，留下详细的宫廷见闻。|Emperor Yang of Sui sent Chang Jun to Chi Tu; his report describes the court in detail.
+671||kedahtua|2|Bujang|义净途经羯荼|Yijing passes through Kedah|唐僧义净西行求法，经室利佛逝与羯荼前往印度。|The monk Yijing sailed by way of Srivijaya and Kedah to India.
+683||srivijaya|0||室利佛逝碑铭|Srivijaya's first inscriptions|苏门答腊出现古马来语碑铭，记录室利佛逝的兴起。|Old Malay inscriptions in Sumatra record the rise of Srivijaya.
+900||kedahtua|2|Bujang|布秧谷寺庙群兴盛|Temples of the Bujang Valley|布秧谷大量印度教、佛教建筑与港口遗迹，显示国际贸易繁荣。|Hindu and Buddhist shrines and port remains show a thriving international trade.
+977||boni|6|Brunei|渤泥遣使北宋|Po-ni sends envoys to Song China|渤泥国王遣使到宋朝，带来龙脑等土产。|The king of Po-ni sent envoys with camphor and other goods to the Song court.
+1025||srivijaya|1|Bujang|注辇（朱罗）远征|The Chola raid|南印度朱罗王朝远征室利佛逝，吉打等地港口受创。|The Chola kingdom of south India attacked Srivijaya's ports, Kedah among them.
+1100||boni|5|Santubong|山都望的贸易与炼铁|Trade and iron at Santubong|砂拉越河口聚落出土大量宋代瓷器和炼铁渣。|The Sarawak River settlements yield much Song pottery and iron slag.
+1299||temasek|0|Singapore|新加坡拉建国传说|The founding of Singapura|《马来纪年》称圣尼拉乌打马在淡马锡建立新加坡拉。|The Malay Annals say Sang Nila Utama founded Singapura at Temasek.
+1303|1387|boni|2|Kuala Terengganu|登嘉楼石碑|The Terengganu Inscription Stone|登嘉楼出土的爪夷文石碑，是半岛现存最早的伊斯兰法令铭文（年代有1303年与1386—87年等解读）。|A stone in Jawi script from Terengganu, the peninsula's earliest known Islamic edict (dated variously to 1303 or 1386–87).
+1365||temasek|0||《爪哇史颂》列马来属地|Majapahit's list of vassals|满者伯夷的《爪哇史颂》把彭亨、淡马锡等列为属地。|The Javanese poem Nagarakretagama lists Pahang, Temasek and others as Majapahit dependencies.
+1398||temasek|1|Singapore|淡马锡陷落|Fall of Temasek|拜里米苏拉离开淡马锡北上，相传因暹罗或满者伯夷进攻。|Parameswara left Temasek and moved north, after a Siamese or Majapahit attack by different accounts.
+1400||melaka|0|Melaka|马六甲建国|Founding of Melaka|拜里米苏拉在马六甲河口建立王国。|Parameswara founded his kingdom at the Melaka River mouth.
+1403||melaka|6|Melaka|明使尹庆到访|The Ming envoy Yin Qing arrives|明成祖派尹庆出使满剌加，开启两国正式往来。|The Yongle emperor sent Yin Qing to Melaka, opening formal ties.
+1405||melaka|6|Melaka|明朝封满剌加|Ming recognition of Melaka|明朝册封并赐诰印，使马六甲得以抗衡暹罗。|The Ming court granted title and seal, helping Melaka stand up to Siam.
+1409|1433|melaka|6|Melaka|郑和船队停靠马六甲|Zheng He's fleets call at Melaka|郑和下西洋期间多次以马六甲为中转站并设官仓。|Zheng He's fleets used Melaka as a staging port with storehouses.
+1411||melaka|6|Melaka|拜里米苏拉亲访明朝|Parameswara visits the Ming court|国王率王后、王子等五百余人到南京朝贡。|The king travelled to Nanjing with his queen, sons and a party of over 500.
+1414||melaka|2|Melaka|伊斯兰化加深|Islam takes root at court|15世纪上半叶马六甲王室皈依伊斯兰，成为传教中心。|In the first half of the 15th century the court embraced Islam and Melaka became a centre of the faith.
+1445||melaka|1|Melaka|马六甲击退暹罗|Melaka repels Siam|敦霹雳等率军击败暹罗的进攻。|Forces led by Tun Perak and others beat back Siamese attacks.
+1456||melaka|0|Melaka|敦霹雳任首相|Tun Perak becomes Bendahara|敦霹雳辅佐数代苏丹四十多年，扩张版图。|Tun Perak served several sultans for over four decades and widened the realm.
+1470||pahang|0|Pekan|彭亨苏丹国建立|The Pahang sultanate begins|马六甲王子穆罕默德受封彭亨苏丹。|The Melaka prince Muhammad was made sultan of Pahang.
+1488||melaka|0|Melaka|马末沙即位|Mahmud Shah takes the throne|末代马六甲苏丹即位，港口依然繁盛。|The last sultan of Melaka began his reign while the port still flourished.
+1509||melaka|6|Melaka|葡萄牙使团首抵|First Portuguese visit|塞克拉率葡萄牙舰队抵达，发生冲突后撤退，部分人被扣。|Sequeira's Portuguese squadron arrived; after a clash it withdrew, leaving captives.
+1511||portuguese|1|Melaka|葡萄牙攻陷马六甲|Portugal takes Melaka|阿尔布克尔克率军攻占马六甲，苏丹出逃。|Albuquerque captured the city and the sultan fled.
+1511||portuguese|3|Melaka|建法摩沙城堡|Building A Famosa|葡萄牙人用石材筑起城堡，城门遗迹至今仍在。|The Portuguese built a stone fort whose gate still stands.
+1521||brunei|6|Brunei|麦哲伦船队访文莱|Magellan's fleet visits Brunei|皮加费塔记下文莱宫廷与水城的繁华。|Pigafetta described the court and water town of Brunei.
+1526||portuguese|1||葡军毁民丹|Portuguese destroy Bintan|流亡的马末沙在民丹的据点被摧毁，后退往甘巴。|Mahmud's base on Bintan was destroyed and he retreated to Kampar.
+1528||johorriau|0|Johor Lama|柔佛苏丹国建立|Founding of Johor|马末沙之子阿拉乌丁在柔佛河流域重建王国。|Mahmud's son Alauddin re-established the kingdom on the Johor River.
+1528||perak|0||霹雳苏丹国建立|Founding of Perak|马末沙长子慕扎法沙受邀成为霹雳首任苏丹。|Mahmud's eldest son Muzaffar became the first sultan of Perak.
+1545||portuguese|2|Melaka|沙勿略在马六甲传教|Francis Xavier in Melaka|耶稣会士方济·沙勿略多次到马六甲。|The Jesuit Francis Xavier visited Melaka several times.
+1564||johorriau|1|Johor Lama|亚齐攻柔佛|Aceh sacks Johor Lama|亚齐苏丹攻破柔佛王城，苏丹被俘往苏门答腊。|Aceh stormed the capital and carried the sultan off to Sumatra.
+1578||brunei|1|Brunei|西班牙攻文莱|The Castilian War|西班牙从马尼拉出兵攻占文莱城，数周后撤走。|A Spanish force from Manila took Brunei town and left within weeks.
+1587||johorriau|1|Johor Lama|葡军焚毁旧柔佛|The Portuguese burn Johor Lama|葡萄牙远征摧毁柔佛的炮台与王城。|A Portuguese expedition destroyed Johor's fortified capital.
+1613||johorriau|1|Johor Lama|亚齐再破柔佛|Aceh attacks Johor again|亚齐苏丹伊斯干达慕达俘走柔佛王族。|Iskandar Muda of Aceh seized members of Johor's royal house.
+1618||pahang|1|Pekan|亚齐征服彭亨|Aceh conquers Pahang|亚齐军攻入彭亨，王族被俘。|Acehnese forces overran Pahang and took the royal family.
+1619||kedah|1|Alor Setar|亚齐攻吉打|Aceh raids Kedah|亚齐军摧毁吉打的胡椒园与城镇。|Aceh destroyed Kedah's town and pepper gardens.
+1629||portuguese|1|Melaka|亚齐舰队惨败|Aceh's fleet defeated|亚齐大举围攻马六甲，被葡萄牙与柔佛方面击败。|A great Acehnese siege of Melaka was broken with Johor's help.
+1641||dutch|1|Melaka|荷兰攻占马六甲|The Dutch take Melaka|荷兰联合柔佛围城五个多月后攻下马六甲。|After a siege of more than five months the Dutch and Johor took Melaka.
+1699||johorriau|0|Kota Tinggi|马末沙二世遇弑|Mahmud Shah II assassinated|苏丹在哥打丁宜被臣下刺杀，马六甲王统断绝。|The sultan was killed at Kota Tinggi, ending the Melaka line.
+1718||johorriau|1||拉惹基切夺位|Raja Kecil seizes the throne|米南加保支持的拉惹基切攻入柔佛。|Raja Kecil, backed by Minangkabau followers, took Johor.
+1722||johorriau|0||武吉斯副王制度|The Bugis viceroys|武吉斯五兄弟拥立苏莱曼，世袭副王掌权。|Bugis brothers installed Sulaiman and held power as hereditary viceroys.
+1725||terengganu|0|Kuala Terengganu|现代登嘉楼王朝建立|Terengganu's present dynasty|再纳阿比丁一世受立为登嘉楼苏丹。|Zainal Abidin I became sultan of Terengganu.
+1735||kedah|0|Alor Setar|吉打迁都亚罗士打一带|Kedah's capital near Alor Setar|王城迁至吉打河畔，今亚罗士打一带逐渐兴起。|The royal seat moved along the Kedah River and Alor Setar grew up.
+1753||dutch|3|Melaka|基督堂落成|Christ Church completed|荷兰人在马六甲建成的红色基督堂，至今仍在使用。|The red Christ Church in Melaka, still in use.
+1766||selangor|0|Kuala Selangor|雪兰莪苏丹国建立|The Selangor sultanate|沙列胡丁受封为首任苏丹。|Salehuddin became the first sultan.
+1773||ns|0|Seri Menanti|拉惹美拉华即位|Raja Melewar installed|森美兰各邦迎米南加保王子为首任严端。|The states invited a Minangkabau prince as their first Yang di-Pertuan Besar.
+1777||brooke|5|Bau|客家矿工在西婆建公司|Chinese mining kongsi on Borneo|18世纪末华人矿工在西婆罗洲组织“公司”开采金矿，后来部分迁入石隆门。|Late in the century Chinese gold miners formed kongsi in west Borneo; some later moved to Bau.
+1784||dutch|1|Melaka|武吉斯围攻马六甲|The Bugis siege of Melaka|拉惹哈吉围攻马六甲时战死。|Raja Haji died while besieging Melaka.
+1786||straits|0|Penang|莱特占领槟榔屿|Light takes Penang|英国东印度公司在槟榔屿升旗，开辟自由港。|The East India Company raised its flag on Penang and opened a free port.
+1791||kedah|1|Penang|吉打试图收复槟城失败|Kedah fails to retake Penang|苏丹出兵索回权益被英军击败，改订年金条约。|The sultan's attempt was crushed and a new annuity treaty followed.
+1800||straits|0|Penang|威省并入槟城|Province Wellesley added|吉打再割让对岸土地，即今威省。|Kedah ceded a strip of the mainland, today's Seberang Perai.
+1816||straits|3|Penang|大英义学创立|Penang Free School opens|东南亚历史最悠久的英文学校之一。|One of the oldest English schools in Southeast Asia.
+1819||johorriau|0|Singapore|莱佛士开埠新加坡|Raffles founds British Singapore|莱佛士与天猛公、胡先苏丹签约，新加坡开埠。|Raffles signed with the Temenggong and Sultan Hussein to open the port.
+1821||siam|1|Alor Setar|暹罗入侵吉打|Siam invades Kedah|暹罗占领吉打，苏丹流亡槟城和马六甲。|Siam occupied Kedah and the sultan fled to Penang and Melaka.
+1824||straits|6||《英荷条约》|The Anglo-Dutch Treaty|英荷以马六甲海峡划分势力范围，马六甲归英。|Britain and the Netherlands split the region along the strait; Melaka went to Britain.
+1825||perak|6||安德森条约|The Low and Anderson agreements|霹雳与雪兰莪在英方斡旋下划定边界、抵制暹罗。|Perak and Selangor settled borders with British help and resisted Siam.
+1826||straits|0||海峡殖民地成立|The Straits Settlements formed|槟城、马六甲、新加坡合并管理。|Penang, Melaka and Singapore were joined under one government.
+1826||siam|6||《伯尼条约》|The Burney Treaty|英国与暹罗订约，默认暹罗在吉打的地位。|Britain accepted Siam's position in Kedah.
+1831||straits|1|Naning|南宁战争|The Naning War|拿督多赛抵抗英国征收什一税，1832年被平定。|Dol Said resisted a British tithe; the war ended in 1832.
+1838||siam|1|Alor Setar|吉打抗暹起事|Kedah rises against Siam|吉打贵族起事收复故土，后被镇压。|Kedah princes rose against Siamese rule and were put down.
+1840||fms|5|Seremban|森美兰与霹雳锡矿兴盛|The tin boom begins|拉律、双溪乌戎、巴生河谷锡矿吸引大量华工。|Tin in Larut, Sungai Ujong and the Klang Valley drew many Chinese miners.
+1841||brooke|0|Kuching|詹姆斯·布鲁克任拉者|James Brooke becomes Rajah|文莱授予布鲁克砂拉越的统治权。|Brunei granted Brooke the government of Sarawak.
+1842||siam|0|Alor Setar|吉打苏丹复位|The sultan of Kedah restored|暹罗允许苏丹回国，玻璃市随后分立。|Siam let the sultan return; Perlis was then split off.
+1843||perlis|0|Kangar|玻璃市分立|Perlis is created|赛胡仙受封为首任拉惹。|Syed Hussin was made the first Raja.
+1846||brunei|0|Labuan|纳闽割让英国|Labuan ceded to Britain|文莱把纳闽岛割给英国，1848年成为直辖殖民地。|Brunei gave Labuan to Britain; it became a colony in 1848.
+1849||brooke|1||实巴荷之战|The battle of Beting Marau|布鲁克与英国海军攻击依班船队，伤亡引起英国国内争议。|Brooke and the Royal Navy attacked an Iban fleet; the toll was questioned in Britain.
+1853||brooke|1|Sibu|伦达布的抵抗|Rentap's resistance|依班领袖伦达布长期抵抗布鲁克扩张，1861年其山寨陷落。|The Iban leader Rentap held out against the Brookes until his fort fell in 1861.
+1855||johor|0|Johor Bahru|建立新山|Founding of Johor Bahru|天猛公在丹绒布蒂利建新市镇，后定名新山。|A new town at Tanjung Puteri was named Johor Bahru.
+1857||brooke|1|Bau|石隆门华工起事|The Bau miners' rising|刘善邦领导的矿工公司攻入古晋，被镇压，伤亡惨重。|Miners of the kongsi associated with Liu Shan Bang attacked Kuching and were crushed with heavy loss.
+1857|1863|pahang|1|Pekan|彭亨内战|The Pahang Civil War|旺阿末与兄长争夺统治权，最终胜出。|Wan Ahmad fought his brother for power and won.
+1859||selangor|5|Kuala Lumpur|吉隆坡开矿兴起|Kuala Lumpur grows from tin|华工在鹅唛河与巴生河汇流处一带开矿，吉隆坡逐渐成形。|Miners opened workings near the meeting of the Gombak and Klang rivers, the start of Kuala Lumpur.
+1861||fms|1|Taiping|拉律战争|The Larut Wars|海山与义兴两派会党为锡矿多次械斗，直到1874年。|The Hai San and Ghee Hin societies fought over tin until 1874.
+1867||straits|0|Singapore|海峡殖民地改直辖|Straits become a Crown colony|由印度政府转归伦敦殖民部。|Control passed from India to the Colonial Office in London.
+1867|1874|selangor|1|Klang|雪兰莪内战|The Selangor Civil War|巴生河谷控制权之争，叶亚来与东姑古丁一方最终胜出。|A struggle for the Klang valley, won by Tengku Kudin's side with Yap Ah Loy.
+1868||straits|3|Penang|叶亚来任吉隆坡甲必丹|Yap Ah Loy leads Kuala Lumpur|叶亚来任华人甲必丹，战后重建市镇。|As Kapitan Cina Yap Ah Loy rebuilt the town after war.
+1874||fms|0|Pangkor|《邦咯条约》|The Pangkor Treaty|霹雳接受英国参政司，开启间接统治。|Perak accepted a British Resident, the start of indirect rule.
+1874||selangor|0|Klang|雪兰莪与双溪乌戎接受参政司|Residents for Selangor and Sungai Ujong|英国把参政司制度推及邻近各邦。|The Resident system spread to Perak's neighbours.
+1875||fms|1|Pasir Salak|伯奇遇刺与霹雳战争|The killing of Birch|马哈拉惹勒拉等人刺杀参政司，英军出兵镇压。|Maharajalela's men killed the Resident and British troops moved in.
+1877||fms|5|Kuala Kangsar|橡胶树苗引进|Rubber seedlings arrive|来自邱园的橡胶苗在瓜拉江沙和新加坡试种。|Seedlings from Kew were planted at Kuala Kangsar and Singapore.
+1878||nborneo|0|Sandakan|北婆租让协议|The North Borneo grants|登特与奥弗贝克向文莱和苏禄取得北婆罗洲的权益。|Dent and Overbeck obtained rights to North Borneo from Brunei and Sulu.
+1880||fms|3|Kuala Lumpur|参政司署迁吉隆坡|Kuala Lumpur becomes Selangor's capital|雪兰莪首府由巴生迁至吉隆坡。|The Selangor government moved from Klang to Kuala Lumpur.
+1881||nborneo|0|Sandakan|北婆罗洲公司获特许状|The North Borneo Charter|英属北婆罗洲公司获王室特许统治该地。|The British North Borneo Company received its royal charter.
+1885||johor|0|Johor Bahru|阿布峇卡称苏丹|Abu Bakar takes the title of sultan|英国承认柔佛统治者为苏丹。|Britain recognised Johor's ruler as sultan.
+1885||fms|4|Taiping|马来亚第一条铁路|The first railway|太平至砵威的铁路通车。|The line from Taiping to Port Weld opened.
+1888||brunei|0|Brunei|北婆三地受英保护|Protectorates on Borneo|文莱、砂拉越与北婆罗洲成为英国保护国。|Brunei, Sarawak and North Borneo became British protectorates.
+1891|1895|pahang|1|Pekan|彭亨抗英起义|The Pahang uprising|拿督峇哈曼、末基劳等人抵抗参政司制度。|Dato Bahaman, Mat Kilau and others resisted British rule.
+1895||johor|0|Johor Bahru|柔佛颁布州宪法|Johor's constitution|半岛第一部成文州宪法。|The first written state constitution on the peninsula.
+1895||ns|0|Seri Menanti|森美兰重组|Negeri Sembilan reconstituted|各邦订约重新联合，接受同一参政司。|The states agreed to reunite under one Resident.
+1894|1905|nborneo|1|Ranau|马特·沙烈抗争|Mat Salleh's rebellion|马特·沙烈对抗公司征税与扩张，1900年在担布南战死。|Mat Salleh fought Company taxes and expansion and died at Tambunan in 1900.
+1896||fms|0|Kuala Lumpur|马来联邦成立|The Federated Malay States|霹雳、雪兰莪、森美兰、彭亨组成联邦，首府吉隆坡。|Perak, Selangor, Negeri Sembilan and Pahang were federated, with Kuala Lumpur as capital.
+1897||fms|0|Kuala Kangsar|首次王族会议|First Conference of Rulers|马来联邦统治者在瓜拉江沙举行首次会议。|The federated rulers met at Kuala Kangsar.
+1900||fms|5|Kuala Lumpur|医学研究所成立|Institute for Medical Research|研究脚气病、疟疾等热带病，至今仍在。|It studied beriberi, malaria and other tropical diseases and still operates.
+1901||brooke|5|Sibu|黄乃裳垦场开埠诗巫|Foochow settlers reach Sibu|黄乃裳率福州移民到诗巫开垦“新福州”。|Wong Nai Siong led Foochow settlers to open "New Foochow" at Sibu.
+1905||fms|3|Kuala Kangsar|马来学院创立|Malay College Kuala Kangsar|培养马来行政精英的寄宿学校。|A residential school that trained the Malay administrative elite.
+1909||fms|6||《英暹条约》|The Anglo-Siamese Treaty|暹罗把吉打、玻璃市、吉兰丹、登嘉楼权益转给英国。|Siam transferred its rights in Kedah, Perlis, Kelantan and Terengganu to Britain.
+1913||fms|0||马来保留地法令|Malay Reservations Enactment|限制马来保留地转让给非马来人。|Restricted the transfer of reserved land away from Malays.
+1914||johor|0|Johor Bahru|柔佛接受总顾问|Johor accepts a General Adviser|柔佛成为实际上的英国属邦。|Johor came effectively under British control.
+1915||kelantan|1|Pasir Puteh|托姜古起义|Tok Janggut's uprising|巴西富地因新税引发起义，很快被镇压。|A revolt over new taxes at Pasir Puteh was quickly crushed.
+1920||straits|3|Penang|学校注册法令|The school registration law|当局要求学校与教师注册，引起华校团体反对。|Schools and teachers had to register, which Chinese school bodies opposed.
+1922||fms|5||史蒂文生限产计划|The Stevenson rubber scheme|限制橡胶出口以托高价格。|Rubber exports were capped to raise prices.
+1922||fms|3||苏丹伊德里斯师范学院|Sultan Idris Training College|1922年在丹绒马林开办，成为马来民族思想摇篮。|Opened at Tanjong Malim in 1922, a cradle of Malay nationalism.
+1928||terengganu|1|Kuala Terengganu|登嘉楼农民起义|The Terengganu uprising|哈芝阿都拉曼·林邦等领导反抗新的土地与林业规定。|Farmers led by Haji Abdul Rahman Limbong and others resisted new land and forest rules.
+1930||fms|0|Kuala Lumpur|马来亚共产党成立|The Malayan Communist Party|在南洋共产党基础上成立。|Formed out of the earlier South Seas Communist Party.
+1937||fms|5||割胶与矿工大罢工|The strikes of 1937|橡胶园与煤矿工人大规模罢工。|Large strikes hit the estates and coal mines.
+1938||fms|3|Kuala Lumpur|马来青年联盟等社团兴起|Young Malay Union founded|易卜拉欣·雅谷等组织马来左翼民族团体。|Ibrahim Yaacob and others formed a left-wing Malay nationalist group.
+1941||japan|1|Kota Bharu|日军在哥打峇鲁登陆|Japan lands at Kota Bharu|12月8日凌晨登陆，太平洋战争在此先行开火。|Landing early on 8 December, the first shots of the Pacific War.
+1942||japan|1|Singapore|新加坡沦陷|The fall of Singapore|2月15日英军投降。|British forces surrendered on 15 February.
+1942||japan|1|Singapore|肃清大屠杀|The Sook Ching massacres|日军在新马对华人进行大规模搜捕和杀害。|Mass screening and killing of Chinese in Singapore and Malaya.
+1943||japan|0|Alor Setar|北部四州划归泰国|Four states transferred to Thailand|吉打、玻璃市、吉兰丹、登嘉楼交给泰国管辖。|Kedah, Perlis, Kelantan and Terengganu were handed to Thailand.
+1943||japan|1|Kota Kinabalu|神山游击队起义|The Jesselton Revolt|郭益南领导游击队攻占亚庇一带，后遭残酷报复。|Albert Kwok's guerrillas seized the Jesselton area and suffered brutal reprisals.
+1944||japan|1|Ranau|山打根死亡行军|The Sandakan Death Marches|盟军战俘被强迫长途行军到兰瑙，绝大多数遇难。|Allied prisoners were marched to Ranau and almost all died.
+1945||japan|1|Singapore|日本投降|Japan surrenders|8月宣布投降，9月在新加坡签署降书。|Japan announced surrender in August and signed in Singapore in September.
+1946||postwar|0|Kuala Lumpur|马来亚联邦成立|The Malayan Union|中央集权、放宽公民权，引发马来社会强烈反对。|A centralised state with wider citizenship provoked strong Malay opposition.
+1946||postwar|0|Johor Bahru|巫统成立|UMNO founded|拿督翁在新山领导成立马来民族统一机构。|Dato Onn Jaafar led the founding of the United Malays National Organisation in Johor Bahru.
+1946||postwar|0|Kuala Lumpur|马来亚印度国大党成立|The Malayan Indian Congress|8月成立，代表印度人社群。|Founded in August to speak for the Indian community.
+1946||crown|0|Kuching|砂拉越让渡与反让渡运动|Cession and anti-cession|末代拉者把砂拉越交给英王室，引起持续数年的反对。|The last Rajah ceded Sarawak to the Crown, sparking years of protest.
+1948||postwar|0|Kuala Lumpur|马来亚联合邦成立|The Federation of Malaya|2月以联合邦取代联邦，恢复苏丹地位。|In February a federation replaced the Union and restored the rulers' position.
+1948||postwar|1|Ipoh|紧急状态爆发|The Emergency begins|6月三名欧籍园丘经理在和丰被杀，当局宣布紧急状态。|The killing of three European planters at Sungai Siput in June led to the Emergency.
+1948||postwar|1|Batang Kali|峇冬加里事件|The Batang Kali killings|苏格兰卫队射杀24名村民，责任至今有争议。|Scots Guards shot dead 24 villagers; accountability is still disputed.
+1949||postwar|0|Kuala Lumpur|马华公会成立|The MCA founded|陈祯禄领导成立马来亚华人公会。|Tan Cheng Lock led the founding of the Malayan Chinese Association.
+1949||postwar|3|Singapore|马来亚大学成立|The University of Malaya|由医学院与莱佛士学院合并。|Formed from the medical college and Raffles College.
+1950||postwar|0||毕利斯计划与新村|The Briggs Plan and New Villages|数十万乡村居民（多为华人）被迁入新村以切断对游击队的支援。|Hundreds of thousands of rural people, mostly Chinese, were resettled to cut supplies to guerrillas.
+1951||postwar|0|Fraser's Hill|钦差大臣葛尼遇刺|Gurney assassinated|10月在福隆港路上遭马共伏击身亡。|He was killed in a communist ambush in October.
+1951||postwar|5|Kuala Lumpur|公积金设立|The Employees Provident Fund|为私人界雇员建立强制储蓄养老制度。|A compulsory savings scheme for private-sector workers.
+1952||postwar|0|Kuala Lumpur|联盟雏形|The Alliance takes shape|巫统与马华在吉隆坡市议会选举中合作。|UMNO and MCA teamed up in the Kuala Lumpur municipal election.
+1955||postwar|0||首次联邦议会选举|First federal election|联盟赢得52席中的51席，东姑任首席部长。|The Alliance won 51 of 52 seats and the Tunku became Chief Minister.
+1955||postwar|0|Baling|华玲和谈|The Baling talks|东姑与陈平会谈，未能达成协议。|The Tunku met Chin Peng; the talks failed.
+1956||postwar|3||拉萨报告书|The Razak Report|确立以马来语为国语的教育方向，同时保留各源流小学。|Set out Malay as the national language in education while keeping primary schools of different streams.
+1956||postwar|0||伦敦独立谈判|The London talks on independence|代表团与英国达成1957年独立协议。|A delegation agreed with Britain on independence in 1957.
+1957||postwar|0|Kuala Lumpur|马来亚独立|Merdeka|8月31日东姑在默迪卡体育场宣告独立。|On 31 August the Tunku proclaimed independence at Merdeka Stadium.
+1957||tunku|0|Kuala Lumpur|联邦宪法生效|The Federal Constitution|确立君主立宪、议会民主与联邦制。|Set up a constitutional monarchy, parliamentary democracy and federation.
+1959||tunku|0||独立后首次大选|First general election after Merdeka|联盟胜选，回教党赢得吉兰丹和登嘉楼州政权。|The Alliance won, while PAS took Kelantan and Terengganu.
+1960||tunku|1||紧急状态结束|The Emergency ends|7月31日正式解除。|Formally lifted on 31 July.
+1961||tunku|0|Singapore|东姑提出马来西亚构想|The Malaysia proposal|5月在新加坡记者午餐会上提出合并构想。|The Tunku floated a merger at a press lunch in May.
+1962||crown|0|Kuching|科博德委员会调查|The Cobbold Commission|调查砂拉越与北婆民意。|It sounded opinion in Sarawak and North Borneo.
+1962||brunei|1|Brunei|文莱叛乱|The Brunei Revolt|人民党起事被英军平定，文莱最终没有加入。|A rebellion by the People's Party was crushed; Brunei stayed out.
+1963||tunku|0|Kuala Lumpur|马来西亚成立|Malaysia is formed|9月16日马来亚、新加坡、砂拉越、沙巴联合组成。|On 16 September Malaya, Singapore, Sarawak and Sabah formed Malaysia.
+1963|1966|tunku|1|Kuching|印马对抗|The Confrontation|印尼反对马来西亚成立，在婆罗洲边境和半岛进行武装渗透。|Indonesia opposed Malaysia with incursions on Borneo and the peninsula.
+1963||tunku|3|Kuala Lumpur|马来西亚广播电视开播|Television begins|12月电视台开播。|Television broadcasting started in December.
+1965||tunku|0|Singapore|新加坡分离|Singapore leaves Malaysia|8月9日新加坡成为独立国家。|Singapore became independent on 9 August.
+1966||tunku|0|Kuching|砂拉越宪政危机|Sarawak's constitutional crisis|首席部长宁甘被撤换，引发法律争议。|Chief Minister Ningkan was removed amid a legal fight.
+1967||tunku|6||亚细安成立|ASEAN founded|马来西亚是五个创始国之一。|Malaysia was one of five founders.
+1967||tunku|5|Kuala Lumpur|马币发行|Malaysia's own currency|中央银行发行新货币。|The central bank issued the new dollar, later renamed ringgit.
+1967||tunku|3||国语法令|The National Language Act|马来语成为唯一官方语言（保留若干例外）。|Malay became the sole official language, with some exceptions.
+1969||tunku|0|Kuala Lumpur|五一三事件|The 13 May incident|大选后吉隆坡爆发严重种族暴力，政府宣布紧急状态。|Serious communal violence in Kuala Lumpur after the election; emergency rule followed.
+1970||razak|0|Kuala Lumpur|《国家原则》公布|The Rukun Negara|8月31日宣布五项原则以促进团结。|Five principles proclaimed on 31 August to build unity.
+1971||razak|5|Kuala Lumpur|新经济政策|The New Economic Policy|目标是消除贫穷与重组社会。|Aimed to reduce poverty and end the link between race and economic role.
+1973||razak|0||国阵成立|Barisan Nasional formed|联盟扩大为多党联合阵线。|The Alliance widened into a broader coalition.
+1974||razak|0|Kuala Lumpur|吉隆坡成为联邦直辖区|Kuala Lumpur becomes a federal territory|2月1日从雪兰莪划出。|Carved out of Selangor on 1 February.
+1974||razak|6|Kuala Lumpur|马中建交|Ties with China|敦拉萨访问北京，是东盟首个与中国建交的国家。|Razak visited Beijing; Malaysia was the first ASEAN member to recognise the People's Republic.
+1974||razak|5|Kuala Lumpur|国家石油公司成立|Petronas founded|掌管全国石油与天然气资源。|It took charge of the country's oil and gas.
+1975||razak|1|Kuala Lumpur|吉隆坡人质事件|The AIA building hostage crisis|日本赤军占领大楼劫持人质。|Japanese Red Army gunmen seized hostages.
+1977||razak|0|Kota Bharu|吉兰丹紧急状态|Emergency in Kelantan|州政治危机后联邦接管。|Federal rule followed a state political crisis.
+1978||razak|5|Putrajaya|越南难民船抵达|The boat people|大量越南船民抵达，比农岛设难民营。|Many Vietnamese refugees arrived; a camp opened on Pulau Bidong.
+1981||mahathir|0|Kuala Lumpur|马哈迪任首相|Mahathir takes office|7月16日就任第四任首相。|He became the fourth prime minister on 16 July.
+1981||mahathir|6||向东学习政策|The Look East policy|学习日本和韩国的工业与工作伦理。|Learning from Japanese and Korean industry and work habits.
+1983||mahathir|0|Kuala Lumpur|第一次宪政危机|The 1983 constitutional crisis|有关君主御准权的争议，最终以折衷方案解决。|A dispute over royal assent ended in compromise.
+1983||mahathir|5|Kuala Lumpur|国产车普腾|The Proton car|国家汽车公司成立，1985年推出首款Saga。|The national car firm was set up; the Saga followed in 1985.
+1985||mahathir|4|Penang|槟威大桥通车|The Penang Bridge|连接槟岛与大陆的长桥启用。|The long bridge linked Penang island to the mainland.
+1985||mahathir|1|Lahad Datu|拿笃持枪袭击|The Lahad Datu shooting|来自菲律宾南部的武装分子抢劫市镇。|Gunmen from the southern Philippines raided the town.
+1987||mahathir|0|Kuala Lumpur|茅草行动|Operation Lalang|政府援引内安法令逮捕百余人，关闭数家报章。|Over a hundred people were detained under the ISA and several newspapers shut.
+1988||mahathir|0|Kuala Lumpur|司法危机|The 1988 judicial crisis|最高法院院长沙烈阿巴斯被革职。|The Lord President Salleh Abas was removed.
+1989||mahathir|1||马共签署和平协议|Peace with the communists|12月在泰南合艾签约，武装斗争结束。|Signed at Hat Yai in December, ending the armed struggle.
+1991||mahathir|5||2020宏愿|Vision 2020|提出在2020年成为先进国的目标。|Set the goal of a developed nation by 2020.
+1993||mahathir|0||取消王室豁免权修宪|Royal immunity curtailed|修宪设特别法庭审理统治者。|An amendment created a Special Court for rulers.
+1994||mahathir|4|Kuala Lumpur|南北大道全线通车|North–South Expressway completed|贯通半岛西部的高速公路。|The expressway ran the length of the west coast.
+1996||mahathir|4|Kuala Lumpur|多媒体超级走廊|The Multimedia Super Corridor|发展科技产业的计划。|A plan to build a technology industry.
+1996||mahathir|4|Kuala Lumpur|首颗卫星MEASAT|The first MEASAT satellites|马来西亚拥有自己的通信卫星。|Malaysia got its own communications satellites.
+1997||mahathir|5|Kuala Lumpur|亚洲金融风暴|The Asian financial crisis|令吉大贬，1998年实施资本管制并固定汇率。|The ringgit plunged; in 1998 capital controls and a fixed rate followed.
+1998||mahathir|0|Kuala Lumpur|安华被革职与烈火莫熄|Anwar sacked; Reformasi|副首相被革职、逮捕，引发大规模改革示威。|The deputy prime minister was sacked and arrested, setting off mass protests.
+1998||mahathir|6|Sepang|吉隆坡国际机场与亚太经合会议|KLIA and APEC|雪邦新机场启用，主办APEC。|The new airport at Sepang opened and Malaysia hosted APEC.
+1998||mahathir|3|Kuala Lumpur|吉隆坡共和联邦运动会|The Commonwealth Games|亚洲首次主办。|The first held in Asia.
+1998||mahathir|4|Kuala Lumpur|双峰塔启用|The Petronas Towers|一度为世界最高建筑。|For a time the tallest buildings in the world.
+1999||mahathir|4|Kuala Lumpur|立百病毒疫情|The Nipah virus outbreak|养猪场爆发的新病毒导致百余人死亡，大量猪只扑杀。|A new virus from pig farms killed over a hundred people and led to mass culling.
+1999||mahathir|0|Putrajaya|首相署迁往布城|Government moves to Putrajaya|联邦行政中心逐步搬迁。|Federal administration moved to the new city.
+2002||mahathir|6||西巴丹与利吉丹裁决|The Sipadan and Ligitan ruling|国际法院裁定两岛主权属马来西亚。|The International Court of Justice awarded both islands to Malaysia.
+2003||abdullah|0|Putrajaya|阿都拉任首相|Abdullah takes office|10月31日接任。|He succeeded on 31 October.
+2004||abdullah|0||大选国阵大胜|BN's landslide|以反贪承诺赢得约九成国会议席。|On an anti-graft platform it won about nine-tenths of the seats.
+2004||abdullah|1|Penang|印度洋海啸|The Indian Ocean tsunami|槟城、吉打沿海数十人罹难。|Dozens died on the Penang and Kedah coasts.
+2007||abdullah|0|Kuala Lumpur|净选盟与兴权会大集会|Bersih and Hindraf rallies|要求干净选举与族群权益的大游行。|Large rallies for clean elections and Indian rights.
+2007||abdullah|4|Sepang|首位马来西亚太空人|The first Malaysian astronaut|谢赫慕斯扎法乘俄罗斯飞船前往国际空间站。|Sheikh Muszaphar Shukor flew to the space station on a Russian craft.
+2008||abdullah|0||308政治海啸|The 2008 political tsunami|国阵首次失去国会三分之二多数，多州变天。|BN lost its two-thirds majority and several states.
+2008||abdullah|6|Singapore|白礁岛裁决|The Pedra Branca ruling|国际法院裁定白礁属新加坡，中岩礁属马来西亚。|The court gave Pedra Branca to Singapore and Middle Rocks to Malaysia.
+2008||abdullah|3|Penang|马六甲与乔治市列世遗|Melaka and George Town listed|两座历史城市列入联合国世界遗产。|The two historic cities entered the World Heritage List.
+2009||abdullah|0|Putrajaya|纳吉任首相|Najib takes office|4月3日接任，提出一个马来西亚。|He took office on 3 April with the "1Malaysia" theme.
+2011||abdullah|0|Putrajaya|废除内安法令宣布|Repeal of the ISA announced|2012年以新的安全法令取代。|Replaced in 2012 by a new security law.
+2013||abdullah|1|Lahad Datu|拿笃入侵事件|The Lahad Datu incursion|自称苏禄苏丹后裔的武装人员登陆沙巴，被军警清剿。|Armed men claiming the Sulu throne landed in Sabah and were driven out.
+2013||abdullah|0||第13届大选|The 13th general election|国阵保住政权但总得票率落后。|BN kept power while losing the popular vote.
+2014||abdullah|4|Sepang|MH370失踪|Flight MH370 disappears|3月8日客机在飞往北京途中失联，至今未找到主机身。|The airliner to Beijing vanished on 8 March; the main wreckage has not been found.
+2014||abdullah|1||MH17被击落|Flight MH17 shot down|7月17日客机在乌克兰东部上空被导弹击落，298人遇难。|A missile brought it down over eastern Ukraine on 17 July, killing 298.
+2015||abdullah|5|Kuala Lumpur|消费税与1MDB弊案曝光|GST and the 1MDB scandal|4月开征消费税，7月媒体报道巨款流入首相账户。|GST began in April; in July reports traced huge sums to the prime minister's accounts.
+2015||abdullah|1|Ranau|沙巴地震|The Sabah earthquake|神山一带6级地震造成18人遇难。|A magnitude 6 quake on Mount Kinabalu killed 18.
+2016||abdullah|4|Kuala Lumpur|第一条捷运线通车|The first MRT line|吉隆坡捷运首阶段启用。|The first stage of the Klang Valley MRT opened.
+2017||abdullah|3|Kuala Lumpur|吉隆坡东南亚运动会|The SEA Games|马来西亚以东道主身份夺得最多金牌。|The hosts topped the medal table.
+2018||reform|0|Putrajaya|首次政党轮替|First change of government|5月9日大选希盟胜出，马哈迪任首相。|Pakatan Harapan won on 9 May and Mahathir returned as prime minister.
+2018||reform|5|Kuala Lumpur|消费税归零|GST zero-rated|6月起税率归零，9月恢复销售与服务税。|The rate went to zero in June and the sales and service tax returned in September.
+2018||reform|0|Kuala Lumpur|安华获特赦|Anwar pardoned|5月获元首全面特赦出狱。|He received a full royal pardon in May.
+2019||reform|0|Putrajaya|投票年龄降至18岁|Voting age lowered to 18|国会通过修宪。|Parliament passed the amendment.
+2019||reform|0|Kuala Lumpur|元首退位与新元首|A change of Agong|苏丹莫哈末五世退位，苏丹阿都拉继任。|Sultan Muhammad V stepped down and Sultan Abdullah succeeded.
+2020||reform|0|Putrajaya|喜来登行动|The Sheraton Move|2月政党重组致希盟政府垮台，慕尤丁组阁。|A realignment in February brought down the government; Muhyiddin took office.
+2020||reform|5||新冠疫情与行动管制令|COVID-19 and the movement control order|3月18日起实施全国行动管制。|A nationwide lockdown began on 18 March.
+2020||reform|0|Kuala Lumpur|纳吉首宗1MDB案定罪|Najib's first conviction|7月高庭裁定滥权等罪名成立，判12年。|In July the High Court convicted him and gave 12 years.
+2021||reform|0|Putrajaya|紧急状态与换相|Emergency and another PM|1月宣布紧急状态，8月依斯迈沙比里任首相。|An emergency was declared in January; Ismail Sabri took office in August.
+2022||reform|0|Kuala Lumpur|纳吉入狱|Najib goes to prison|8月联邦法院维持原判。|The Federal Court upheld the verdict in August.
+2022||reform|0||第15届大选与团结政府|The 15th general election|11月大选出现悬峙国会，安华任首相。|A hung parliament in November; Anwar became prime minister.
+2022||reform|0|Putrajaya|反跳槽法生效|The anti-party-hopping law|议员跳党须补选。|Lawmakers who switch parties lose their seats.
+2023||reform|0||强制死刑废除|Mandatory death penalty abolished|法官可酌情判处监禁。|Judges may now impose prison instead.
+2023||reform|0||六州选举|Six state elections|希盟—国阵与国盟各保三州。|The unity government and Perikatan each held three.
+2024||reform|0|Johor Bahru|苏丹依布拉欣登基元首|Sultan Ibrahim becomes Agong|1月31日就任第17任最高元首。|He took office as the seventeenth Agong on 31 January.
+2024||reform|6|Johor Bahru|马新经济特区签署|The Johor–Singapore Special Economic Zone|2025年1月正式签署协议（2024年先签备忘录）。|A memorandum in 2024 led to the formal agreement in January 2025.
+2025||reform|1|Putrajaya|布特拉高原天然气管爆炸|The Putra Heights pipeline fire|4月1日雪兰莪气管爆裂大火，百余人受伤。|A gas pipeline blast in Selangor on 1 April injured over a hundred.
+2025||reform|6|Kuala Lumpur|马来西亚担任亚细安主席|ASEAN chair|10月吉隆坡峰会东帝汶加入，泰柬签署和平协议。|At the October summit Timor-Leste joined and Thailand and Cambodia signed a peace accord.
+2025||reform|0|Kota Kinabalu|沙巴州选举|The Sabah state election|11月29日举行，本土政党表现突出。|Held on 29 November, with Sabah-based parties strong.
+2025||reform|0|Kuala Lumpur|纳吉第二案定罪|Najib convicted again|12月26日高庭裁定1MDB案滥权与洗钱罪成，判15年与巨额罚款；他已上诉。|On 26 December the High Court convicted him in the main 1MDB case with 15 years and a heavy fine; he has appealed.
+2026||reform|0|Kuala Lumpur|首相任期上限修宪未过|The term-limit bill fails|3月2日下议院以146票赞成，差两票未达三分之二。|On 2 March it got 146 votes, two short of two-thirds.
+2026||reform|0|Seremban|森美兰王位争议|The Negeri Sembilan succession dispute|4月四名酋长中多数宣布废黜严端另立人选，州政府不承认；案件仍在法院。|In April a majority of territorial chiefs declared the ruler removed and named another; the state government rejected it. Cases are still in court.
+2026||reform|0|Johor Bahru|柔佛州选举|The Johor state election|7月11日国阵赢得56席中的48席。|On 11 July BN won 48 of 56 seats.
+2026||reform|0|Seremban|森美兰州选举|The Negeri Sembilan state election|8月1日国阵与国盟阵营胜出，依斯迈拉欣任大臣。|On 1 August the BN–PN side won and Ismail Lasim became Menteri Besar.
+2026||reform|0|Kuala Lumpur|纳吉改为居家服刑|Najib moved to house arrest|11月10日高庭扫清障碍后，纳吉返家服首案刑期。|After a High Court ruling on 10 November he went home to serve the first sentence.
+2026||reform|0|Melaka|马六甲州选举|The Melaka state election|11月14日国阵赢得28席中的21席。|On 14 November BN won 21 of 28 seats.
+2026||reform|0|Kuching|砂拉越州选举|The Sarawak state election|12月12日砂盟大胜，阿邦佐哈里连任总理。|On 12 December GPS won by a wide margin and Abang Johari stayed Premier.
+2026||reform|0|Putrajaya|巫统撤回支持|UMNO withdraws support|12月21日国阵宣布撤回对安华的支持；元首下令部长留任，扎希27日称将回任并称大选须在2027年6月前举行，局势仍在变化。|On 21 December BN withdrew support for Anwar; the Agong told ministers to stay, and on 27 December Zahid said he would return and that an election is due by June 2027. The situation is still moving.

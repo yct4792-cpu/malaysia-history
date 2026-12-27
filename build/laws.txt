@@ -1,0 +1,47 @@
+1303|登嘉楼石碑法令|Terengganu Stone edicts|2|boni|刻在石碑上的早期伊斯兰法规定，涉及债务与道德（年代有不同解读）。|Early Islamic rules cut in stone, on debts and morals (the date is read differently).
+1450|《马六甲法典》|Undang-Undang Melaka|0|melaka|汇合马来习惯法与伊斯兰法，规定官职、刑罚和商事，为后来各州法典的蓝本。|Blended Malay custom with Islamic law on offices, crimes and trade; later state codes drew on it.
+1450|《马六甲海事法典》|Undang-Undang Laut Melaka|6|melaka|规定船长与船员职责、货运和海上纠纷。|Set out the duties of captains and crews, cargo and disputes at sea.
+1596|《彭亨法典》|Pahang legal code|0|pahang|苏丹阿都嘉化时期依据马六甲法典修订。|A revision of the Melaka code under Sultan Abdul Ghafur.
+1630|《霹雳九十九条》|The 99 Laws of Perak|0|perak|以问答形式记录王室、村长与习俗规则（年代不确定）。|Customary rules for rulers and headmen in question-and-answer form (date uncertain).
+1650|阿达柏芭蒂|Adat Perpatih|2|ns|森美兰沿用的母系习惯法，田产由女儿继承，族长按母系推举。|Matrilineal custom in Negeri Sembilan: daughters inherit ancestral land and heads are chosen through the female line.
+1807|槟城司法宪章|The Charter of Justice|3|straits|首次在槟城引入英国法院制度。|Brought English courts to Penang for the first time.
+1824|《英荷条约》|Anglo-Dutch Treaty|6|straits|划分英荷势力范围，奠定今日马印边界的基础。|Split British and Dutch spheres, the basis of today's border with Indonesia.
+1826|《伯尼条约》|Burney Treaty|6|siam|英国与暹罗划定在半岛北部的利益。|Settled British and Siamese interests in the north.
+1871|华民与会党管制法令|Societies control ordinance|3|straits|海峡殖民地管制秘密会社，1877年设华民护卫司署。|The Straits began controlling secret societies and set up a Chinese Protectorate in 1877.
+1874|《邦咯条约》|Pangkor Treaty|6|fms|霹雳苏丹接受英国参政司，除马来宗教与习俗外须听取其意见。|Perak took a Resident whose advice applied to all but Malay religion and custom.
+1883|废除债务奴役|End of debt slavery|5|fms|霹雳等地逐步废除债务奴役制度。|Perak and other states phased out debt bondage.
+1895|《马来联邦条约》|Federation Treaty|0|fms|四邦同意组成联邦并设总驻扎官。|Four states agreed to federate under a Resident-General.
+1895|柔佛州宪法|Constitution of Johor|0|johor|确立苏丹与议会制度的成文宪法。|A written constitution for the sultan and state councils.
+1909|《英暹条约》|Anglo-Siamese Treaty|6|fms|划定今日泰马边界。|Drew the basis of today's Thai border.
+1911|登嘉楼州宪法|Constitution of Terengganu|0|terengganu|规定君权与继承。|Set out royal powers and succession.
+1913|《马来保留地法令》|Malay Reservations Enactment|1|fms|限制马来人保留地的买卖。|Protected reserved land from sale to non-Malays.
+1920|学校注册法令|School Registration Ordinance|4|straits|所有学校须注册，当局可关闭学校。|Required schools to register and let officials close them.
+1933|外侨限制法令|Aliens Ordinance|5|straits|限制外来移民人数，影响华人南来。|Capped new arrivals, chiefly from China.
+1946|马来亚联邦宪制|Malayan Union constitution|0|postwar|削弱苏丹主权、放宽公民权，遭强烈反对。|Weakened the rulers and widened citizenship; strongly opposed.
+1948|《马来亚联合邦协定》|Federation of Malaya Agreement|0|postwar|恢复统治者地位并确立马来人特殊地位。|Restored the rulers and recognised the special position of the Malays.
+1948|紧急法令|Emergency regulations|3|postwar|授权拘留、宵禁和迁徙。|Gave powers of detention, curfew and resettlement.
+1951|《公积金法令》|Employees Provident Fund Ordinance|5|postwar|强制雇主与雇员供款养老。|Compulsory retirement savings from employer and worker.
+1952|《教育法令》与《公民权修订》|Education and citizenship ordinances|4|postwar|推行国民学校政策，同年放宽公民权。|Began a national school policy and widened citizenship.
+1955|《雇佣法令》|Employment Act|5|postwar|规定工资、工时与假期的基本保障。|Basic protections on pay, hours and leave.
+1957|《联邦宪法》|Federal Constitution|0|tunku|国家最高法律：君主立宪、基本自由、回教为联邦宗教、各宗教自由、马来语为国语及马来人特殊地位。|The supreme law: constitutional monarchy, basic liberties, Islam as the federation's religion with freedom for others, Malay as national language and the Malay special position.
+1960|《内部安全法令》|Internal Security Act|3|tunku|允许不经审讯扣留，2012年废除。|Allowed detention without trial; repealed in 2012.
+1961|《教育法令》|Education Act|4|tunku|确立国民与国民型学校制度。|Set the system of national and national-type schools.
+1963|《1963年马来西亚协定》|Malaysia Agreement (MA63)|6|tunku|沙巴、砂拉越等加入的条件，含移民自主权等保障。|The terms on which Sabah and Sarawak joined, including control of immigration.
+1967|《国语法令》|National Language Act|4|tunku|马来语为官方语言。|Made Malay the official language.
+1970|《国家原则》|Rukun Negara|0|razak|信奉上苍、忠于君国、维护宪法、尊崇法治、培养德行。|Belief in God, loyalty to king and country, upholding the constitution, rule of law and good behaviour.
+1971|修宪限制敏感议题|Sensitive-issues amendment|0|razak|禁止公开质疑国语、统治者地位、特殊地位与公民权等条款。|Barred public questioning of the national language, rulers, special position and citizenship clauses.
+1971|《大学与大专法令》|Universities and University Colleges Act|4|razak|长期限制学生参政，后逐步放宽。|Long restricted student politics; later relaxed.
+1974|《石油发展法令》|Petroleum Development Act|5|razak|石油资源授予国油公司。|Vested oil and gas in Petronas.
+1976|《婚姻与离婚法改革法令》|Law Reform (Marriage and Divorce) Act|2|razak|非回教徒实行一夫一妻制。|Made marriage monogamous for non-Muslims.
+1993|修宪取消统治者豁免权|Removal of royal immunity|0|mahathir|设立特别法庭。|Set up the Special Court.
+1996|《教育法令》|Education Act 1996|4|mahathir|把学前教育纳入体系，马来语为主要教学媒介。|Brought preschool into the system with Malay as the main medium.
+2001|《儿童法令》|Child Act|5|mahathir|整合儿童保护条文。|Consolidated child protection.
+2009|《反贪污委员会法令》|MACC Act|3|abdullah|设立反贪污委员会。|Created the Anti-Corruption Commission.
+2010|《个人资料保护法令》|Personal Data Protection Act|3|abdullah|规范商业机构处理个人资料。|Rules for businesses handling personal data.
+2012|《和平集会法令》与《安全罪行（特别措施）法令》|Peaceful Assembly Act and SOSMA|3|abdullah|取代部分旧法，仍受批评。|Replaced some older powers, still criticised.
+2015|《消费税》实施|Goods and Services Tax|1|abdullah|6%消费税，2018年取消。|A 6% tax, removed in 2018.
+2019|18岁投票修宪|Undi18 amendment|0|reform|投票与参选年龄降至18岁。|Lowered the voting and candidacy age to 18.
+2022|反跳槽修宪|Anti-party-hopping amendment|0|reform|跳党议员丧失议席。|Members who defect lose their seats.
+2022|MA63修宪|MA63 constitutional amendment|0|reform|恢复沙巴、砂拉越作为马来西亚伙伴的表述。|Restored wording on Sabah and Sarawak as partners in the federation.
+2023|废除强制死刑|Abolition of mandatory death sentences|3|reform|法官获得量刑裁量权。|Judges regained sentencing discretion.
+2025|《网络安全（线上安全）法令》|Online Safety Act 2025|3|reform|要求大型网络平台承担安全责任，2026年生效。|Puts safety duties on large platforms; in force 2026.
